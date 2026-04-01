@@ -1,0 +1,7 @@
+.nav{
+    background-color: rgb(58, 183, 255);
+    grid-column: 1 / 3;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+}

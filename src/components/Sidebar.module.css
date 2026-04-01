@@ -1,0 +1,20 @@
+.sideBar {
+  background-color: rgb(1, 123, 194);
+  grid-column: 1/2;
+  min-width: 200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.sideBarItem {
+  display: block;
+  width: 100%;
+  border: none;
+  margin-bottom: 20px;
+  padding: 10px;
+}
+.sideBarItem:hover {
+  background-color: white;
+  cursor: pointer;
+}
